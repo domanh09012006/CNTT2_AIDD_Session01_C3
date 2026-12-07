@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 96ea9bb6bcc5cb385ebc025e4f9e407960705892 Nam <nam@example.com> 1796605800 +0700	commit (initial): Thêm hàm đánh dấu việc đã xong (4/4 test)
+96ea9bb6bcc5cb385ebc025e4f9e407960705892 8b2e700edddbb2472e900b00658ab16274eb10ae Nam <nam@example.com> 1796606100 +0700	commit: Bỏ qua thư mục dữ liệu
+8b2e700edddbb2472e900b00658ab16274eb10ae c300e2062f40650d8c3b33c12904ae2c62cf1c87 domanh09012006 <doducmanh09012006@gmail.com> 1796640654 +0700	commit: Đổi tên trường ngày hạn thành dueDate
